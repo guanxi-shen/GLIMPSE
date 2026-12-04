@@ -7,6 +7,11 @@
   </p>
   <p><b>AAAI 2027</b></p>
   <p>
+    <a href="https://arxiv.org/abs/2506.18985">Paper</a> &nbsp;|&nbsp;
+    <a href="#citation">BibTeX</a>
+  </p>
+  <p>
+    <a href="https://arxiv.org/abs/2506.18985"><img src="https://img.shields.io/badge/arXiv-2506.18985-b31b1b?style=flat-square" alt="arXiv"></a>
     <a href="#citation"><img src="https://img.shields.io/badge/AAAI-2027-1f6feb?style=flat-square" alt="AAAI 2027"></a>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea44f?style=flat-square" alt="MIT License"></a>
     <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"></a>
