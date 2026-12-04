@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "glimpse-explain"
+version = "1.0.0"
+description = "GLIMPSE: response-level cross-modal saliency for vision-language models"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Guanxi Shen" }]
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.2",
+    "torchvision",
+    "transformers==4.57.6",
+    "accelerate==1.12.0",
+    "numpy",
+    "opencv-python-headless",
+    "pillow",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["glimpse"]
